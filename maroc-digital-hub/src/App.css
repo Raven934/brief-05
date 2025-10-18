@@ -1,0 +1,12 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: white;
+}
+.app-container{
+    display: flex;
+    flex-direction: column;
+}
+#navbar{
+    background-color: #E6D8C3;
+}

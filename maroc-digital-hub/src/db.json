@@ -1,0 +1,299 @@
+{
+  "sectors": [
+    "Tous les secteurs",
+    "FinTech",
+    "E-commerce",
+    "HealthTech",
+    "AI",
+    "AgriTech",
+    "GreenTech"
+  ],
+  "sectorData": [
+    {
+      "name": "FinTech",
+      "startupCount": "45 startups",
+      "iconName": "FaBriefcase"
+    },
+    {
+      "name": "E-commerce",
+      "startupCount": "28 startups", 
+      "iconName": "FaShoppingCart"
+    },
+    {
+      "name": "HealthTech",
+      "startupCount": "24 startups",
+      "iconName": "FaHeartbeat"
+    },
+    {
+      "name": "MobileApp",
+      "startupCount": "35 startups",
+      "iconName": "FaMobileAlt"
+    }
+  ],
+  "startupOfTheMonth": {
+    "name": "TechMaroc Solutions",
+    "description": "Solutions de paiement digital pour l'Afrique",
+    "sector": "FinTech",
+    "image": "/assets/startupdumois.png"
+  },
+  "startups": [
+    {
+      "id": "techmaroc-solutions",
+      "name": "TechMaroc Solutions",
+      "description": "Solutions de paiement digital pour l'Afrique",
+      "sector": "FinTech",
+      "imageUrl": "/assets/startupdumois.png"
+    },
+    {
+      "id": "healthconnect",
+      "name": "HealthConnect",
+      "description": "Télémédecine et suivi de santé connecté",
+      "sector": "HealthTech",
+      "imageUrl": "/assets/healthconnect.png"
+    },
+    {
+      "id": "ecoroute",
+      "name": "EcoRoute",
+      "description": "Optimisation logistique pour un transport durable",
+      "sector": "GreenTech",
+      "imageUrl": "/assets/ecoroute.png"
+    },
+    {
+      "id": "datapredict",
+      "name": "DataPredict",
+      "description": "Analyse prédictive pour les entreprises",
+      "sector": "AI",
+      "imageUrl": "/assets/datapredict.png"
+    },
+    {
+      "id": "agrismart",
+      "name": "AgriSmart",
+      "description": "Solutions IoT pour l'agriculture de précision",
+      "sector": "AgriTech",
+      "imageUrl": "/assets/agrismart.png"
+    },
+    {
+      "id": "learnsphere",
+      "name": "LearnSphere",
+      "description": "Plateforme d'apprentissage en ligne interactive",
+      "sector": "EdTech",
+      "imageUrl": "/assets/learnsphere.png"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "imageUrl": "/assets/weekend.png",
+      "imageAlt": "Image de l'événement Startup Weekend Casablanca",
+      "tag": "AVEC DES MENTORS EXPÉRIMENTÉS",
+      "title": "Startup Weekend Casablanca",
+      "description": "Un weekend intense pour créer votre startup en 54 heures avec des mentors expérimentés.",
+      "date": "mercredi 15 octobre 2025",
+      "time": "09:00",
+      "location": "Technopark Casablanca",
+      "participants": "120/150 participants",
+      "organizer": "Organisé par Startup Maroc"
+    },
+    {
+      "id": 2,
+      "imageUrl": "/assets/fintech.png",
+      "imageAlt": "Image de l'événement FinTech Summit Morocco",
+      "tag": null,
+      "title": "FinTech Summit Morocco",
+      "description": "Conférence internationale sur les technologies financières et l'inclusion financière.",
+      "date": "mercredi 22 octobre 2025",
+      "time": "08:30",
+      "location": "Four Seasons Hotel Rabat",
+      "participants": "200/300 participants",
+      "organizer": "Organisé par Morocco FinTech Association"
+    },
+    {
+      "id": 3,
+      "imageUrl": "/assets/ai.png",
+      "imageAlt": "Image de l'événement AI & Innovation Meetup",
+      "tag": null,
+      "title": "AI & Innovation Meetup",
+      "description": "Rencontre mensuelle des passionnés d'intelligence artificielle au Maroc.",
+      "date": "mercredi 5 novembre 2025",
+      "time": "18:00",
+      "location": "ENSAM Rabat",
+      "participants": "85/100 participants",
+      "organizer": "Organisé par AI Morocco Community"
+    }
+  ],
+  "forumMessages": [
+    {
+      "id": 1,
+      "author": "Karim Alaoui",
+      "avatar": null,
+      "timestamp": "il y a 2 heures",
+      "category": "FinTech",
+      "content": "Bonjour à tous ! Je cherche des retours d'expérience sur l'intégration de solutions de paiement mobile au Maroc. Des recommandations ?"
+    },
+    {
+      "id": 2,
+      "author": "Fatima Zahra",
+      "avatar": null,
+      "timestamp": "il y a 5 heures",
+      "category": "AI",
+      "content": "Quelqu'un a participé au dernier AI & Innovation Meetup ? J'aimerais avoir un résumé des sujets abordés sur l'IA générative."
+    },
+    {
+      "id": 3,
+      "author": "Youssef El Fassi",
+      "avatar": null,
+      "timestamp": "il y a 1 jour",
+      "category": "Général",
+      "content": "Je suis un investisseur et je souhaite entrer en contact avec des startups dans le secteur de la GreenTech. Qui sont les acteurs clés à suivre en ce moment ?"
+    },
+    {
+      "id": 4,
+      "author": "Leila Bennani",
+      "avatar": null,
+      "timestamp": "il y a 3 jours",
+      "category": "E-commerce",
+      "content": "Quelles sont les meilleures stratégies logistiques pour un site e-commerce qui débute au Maroc ? Comment optimiser les coûts de livraison ?"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "admin@marocdigitalhub.com",
+      "password": "admin123",
+      "role": "admin",
+      "firstName": "Ahmed",
+      "lastName": "Bennani",
+      "email": "admin@marocdigitalhub.com",
+      "phone": "+212 6 12 34 56 78",
+      "avatar": "/assets/avatars/admin.png",
+      "permissions": ["manage_users", "manage_events", "manage_startups", "manage_forum", "view_analytics"],
+      "createdAt": "2024-01-15",
+      "lastLogin": "2024-10-15"
+    },
+    {
+      "id": 2,
+      "username": "moderator@marocdigitalhub.com",
+      "password": "moderator123",
+      "role": "moderator",
+      "firstName": "Fatima",
+      "lastName": "El Amrani",
+      "email": "moderator@marocdigitalhub.com",
+      "phone": "+212 6 23 45 67 89",
+      "avatar": "/assets/avatars/moderator.png",
+      "permissions": ["manage_events", "moderate_forum", "manage_startups"],
+      "createdAt": "2024-02-20",
+      "lastLogin": "2024-10-14"
+    },
+    {
+      "id": 3,
+      "username": "entrepreneur@example.com",
+      "password": "entrepreneur123",
+      "role": "entrepreneur",
+      "firstName": "Youssef",
+      "lastName": "Benjelloun",
+      "email": "entrepreneur@example.com",
+      "phone": "+212 6 34 56 78 90",
+      "avatar": "/assets/avatars/entrepreneur.png",
+      "company": "TechMaroc Solutions",
+      "sector": "FinTech",
+      "permissions": ["create_startup_profile", "register_events", "participate_forum"],
+      "createdAt": "2024-03-10",
+      "lastLogin": "2024-10-15"
+    },
+    {
+      "id": 4,
+      "username": "investor@marocinvest.com",
+      "password": "investor123",
+      "role": "investor",
+      "firstName": "Karim",
+      "lastName": "Alaoui",
+      "email": "investor@marocinvest.com",
+      "phone": "+212 6 45 67 89 01",
+      "avatar": "/assets/avatars/investor.png",
+      "company": "Maroc Invest Capital",
+      "investmentFocus": ["FinTech", "HealthTech", "AI"],
+      "permissions": ["view_startups", "contact_startups", "register_events", "participate_forum"],
+      "createdAt": "2024-04-05",
+      "lastLogin": "2024-10-13"
+    },
+    {
+      "id": 5,
+      "username": "startup_founder@healthconnect.ma",
+      "password": "founder123",
+      "role": "startup_founder",
+      "firstName": "Aicha",
+      "lastName": "Idrissi",
+      "email": "startup_founder@healthconnect.ma",
+      "phone": "+212 6 56 78 90 12",
+      "avatar": "/assets/avatars/founder.png",
+      "company": "HealthConnect",
+      "sector": "HealthTech",
+      "permissions": ["manage_startup_profile", "register_events", "participate_forum", "post_updates"],
+      "createdAt": "2024-05-12",
+      "lastLogin": "2024-10-15"
+    },
+    {
+      "id": 6,
+      "username": "mentor@digitalexpert.ma",
+      "password": "mentor123",
+      "role": "mentor",
+      "firstName": "Omar",
+      "lastName": "Fassi",
+      "email": "mentor@digitalexpert.ma",
+      "phone": "+212 6 67 89 01 23",
+      "avatar": "/assets/avatars/mentor.png",
+      "expertise": ["Digital Marketing", "Business Strategy", "FinTech"],
+      "yearsExperience": 15,
+      "permissions": ["mentor_startups", "register_events", "participate_forum", "create_content"],
+      "createdAt": "2024-06-18",
+      "lastLogin": "2024-10-14"
+    },
+    {
+      "id": 7,
+      "username": "student@emi.ac.ma",
+      "password": "student123",
+      "role": "student",
+      "firstName": "Salma",
+      "lastName": "Tazi",
+      "email": "student@emi.ac.ma",
+      "phone": "+212 6 78 90 12 34",
+      "avatar": "/assets/avatars/student.png",
+      "university": "École Mohammadia d'Ingénieurs",
+      "major": "Informatique",
+      "graduationYear": 2025,
+      "permissions": ["register_events", "participate_forum", "access_resources"],
+      "createdAt": "2024-07-22",
+      "lastLogin": "2024-10-15"
+    },
+    {
+      "id": 8,
+      "username": "developer@freelance.com",
+      "password": "developer123",
+      "role": "developer",
+      "firstName": "Mehdi",
+      "lastName": "Benchekroun",
+      "email": "developer@freelance.com",
+      "phone": "+212 6 89 01 23 45",
+      "avatar": "/assets/avatars/developer.png",
+      "skills": ["React", "Node.js", "Python", "Mobile Development"],
+      "experienceLevel": "Senior",
+      "permissions": ["register_events", "participate_forum", "showcase_projects"],
+      "createdAt": "2024-08-30",
+      "lastLogin": "2024-10-14"
+    },
+    {
+      "id": 9,
+      "username": "user@example.com",
+      "password": "user123",
+      "role": "user",
+      "firstName": "Nadia",
+      "lastName": "Cherkaoui",
+      "email": "user@example.com",
+      "phone": "+212 6 90 12 34 56",
+      "avatar": "/assets/avatars/user.png",
+      "permissions": ["register_events", "participate_forum"],
+      "createdAt": "2024-09-15",
+      "lastLogin": "2024-10-15"
+    }
+  ]
+}
